@@ -4,7 +4,7 @@ Backend engineer turning ideas into services and products — currently diving d
 
 ### Thoughts
 
-> Software engineering is what happens to programming when you add time and other programmers.
+> Software engineering is what happens when you add time, human judgment, AI, and the responsibility to make things work reliably.
 
 **I like working with**
 
